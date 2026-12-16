@@ -1,0 +1,9 @@
+project: savantenvs/cen64
+target: cli-options
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cli-options/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_options
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/cen64
+target: pif-rom
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/pif-rom/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_pifrom
+    libfuzzer: true
+    timeout: 10

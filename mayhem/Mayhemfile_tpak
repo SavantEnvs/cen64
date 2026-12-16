@@ -1,0 +1,9 @@
+project: savantenvs/cen64
+target: tpak
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/tpak/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_tpak
+    libfuzzer: true
+    timeout: 10
